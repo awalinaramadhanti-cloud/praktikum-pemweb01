@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tugas 3 - FAQ Interaktif jQuery</title>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            padding: 20px;
+            max-width: 800px;
+            margin: auto;
+        }
+        .faq-container {
+            margin-top: 20px;
+        }
+        .question {
+            background-color: #f4f4f4;
+            padding: 15px;
+            margin-bottom: 5px;
+            cursor: pointer;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+        }
+    
+        .question-hover {
+            background-color: #cd5c5c;
+            color: white;
+        }
+        .answer {
+            background-color: #808080;
+            padding: 15px;
+            margin-bottom: 10px;
+            border-radius: 5px;
+            display: none; 
+        }
+        .arrow {
+            float: right;
+            transition: transform 0.3s;
+        }
+        .expanded .arrow {
+            transform: rotate(90deg);
+        }
+    </style>
+</head>
+<body>
+    <h1>FAQ Interaktif</h1>
+
+    <div class="faq-container">
+        <div class="question" id="q1">
+            Apa itu jQuery? <span class="arrow">▶</span>
+        </div>
+        <div class="answer">
+            jQuery adalah pustaka JavaScript yang cepat, kecil, dan kaya fitur. Ini membuat hal-hal seperti penanganan HTML document traversal dan manipulasi, penanganan acara (event handling), animasi, dan Ajax menjadi jauh lebih sederhana dengan API yang mudah digunakan yang berfungsi konsisten di berbagai browser.
+        </div>
+
+        <div class="question" id="q2">
+         Bagaimana cara menggunakan .click() di jQuery? <span class="arrow">▶</span>
+        </div>
+        <div class="answer">
+            Metode .click() digunakan untuk melampirkan penangan acara "click" ke elemen HTML yang dipilih. Sintaks dasarnya adalah $("selector").click(function() { ... });.
+        </div>
+
+        <div class="question" id="q3">
+            Apa yang dimaksud dengan "Toggle"? <span class="arrow">▶</span>
+        </div>
+        <div class="answer">
+             Toggle adalah fitur atau fungsi yang memungkinkan pengguna untuk beralih di antara dua kondisi atau opsi yang saling eksklusif (misalnya, hidup/mati, aktif/nonaktif, ya/tidak). Fitur ini bertindak seperti sakelar dua arah. 
+        </div>
+        
+        <div class="question" id="q4">
+            Simbol apa yang merupakan alias untuk objek jQuery <span class="arrow">▶</span>
+        </div>
+        <div class="answer">
+            Simbol dolar ($) adalah alias yang paling umum dan standar untuk objek jQuery.
+        </div>
+
+        <div class="question" id="q5">
+            Apa fungsi utama dari Toggle? <span class="arrow">▶</span>
+        </div>
+        <div class="answer">
+            Fungsi utama toggle adalah menyediakan sakelar untuk beralih cepat antara dua kondisi atau mode (seperti "aktif/nonaktif", "on/off", atau dua pilihan yang saling eksklusif) dengan satu kali klik atau tekan, memberikan kontrol biner yang intuitif dan umpan balik langsung untuk mengaktifkan atau menonaktifkan fungsi tertentu pada perangkat atau aplikasi
+        </div>
+    <script src="script.js"></script>
+<div></div>
+</body>
+</html>
